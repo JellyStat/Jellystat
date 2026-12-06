@@ -27,7 +27,7 @@ Jellystat is supported on these platforms. Both need a PostgreSQL database.
 
 | Platform | How it's installed | Where to get it |
 |---|---|---|
-| [Docker](#docker) | Container image, set up with Docker Compose | `ghcr.io/jellystat/jellystat-api-core` |
+| [Docker](#docker) | Container image, set up with Docker Compose | `ghcr.io/jellystat/jellystat-api-core` or `cyfershepard/jellystat-api-core` (see [Images](#images)) |
 | [Windows](#windows) | Installer that sets Jellystat up as a Windows service | `Jellystat-Setup-x.x.x.x.exe` from the [JellyStat-API-Core releases](https://github.com/JellyStat/JellyStat-API-Core/releases) |
 
 ### Docker
@@ -45,6 +45,20 @@ Jellystat runs as a single Docker container next to a PostgreSQL database.
 4. Open `http://<your-server>:3000` and follow the setup wizard to connect your Jellyfin or Emby server.
 
 Every setting is listed in [Environment Variables](#environment-variables) below.
+
+#### Images
+
+The same image is published to both registries, for `linux/amd64` and `linux/arm64`. Use whichever you prefer in `docker-compose.yml`:
+
+| Registry | Image |
+|---|---|
+| GitHub Container Registry | [`ghcr.io/jellystat/jellystat-api-core`](https://github.com/JellyStat/JellyStat-API-Core/pkgs/container/jellystat-api-core) |
+| Docker Hub | [`cyfershepard/jellystat-api-core`](https://hub.docker.com/r/cyfershepard/jellystat-api-core) |
+
+| Tag | What it is |
+|---|---|
+| `latest` | The latest build from `main` (recommended) |
+| `<version>` | A specific version, for example `2.0.0.0`, to pin an install |
 
 ### Windows
 
