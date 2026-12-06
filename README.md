@@ -123,6 +123,7 @@ With Docker, set these in your `.env` file. On Windows, set them in `jellystat.j
 | ALLOW_UNAUTHENTICATED_PASSWORD_RESET | `false` | `true` | Recovery mode for a locked-out admin. While it's on, **anyone who can reach Jellystat can reset local user passwords**. Turn it on, recover access, then turn it off and restart |
 | MINIMUM_SECONDS_TO_INCLUDE_PLAYBACK | `1` | `10` | The minimum time (in seconds) to include a playback record, which can be used to exclude short playbacks |
 | NEW_WATCH_EVENT_THRESHOLD_HOURS | `1` | `1-12` | The max time between watch sessions before a new session is created. A watch of the same item within this many hours is added onto the last session; after it, a new watch event is recorded |
+| REJECT_SELF_SIGNED_CERTIFICATES | `true` | `false` | Set to `false` to connect to a Jellyfin or Emby server that uses a self-signed certificate. Certificate errors from the media server are then ignored |
 | COMPLETION_THRESHOLD_PERCENTAGE | `90` | `95` | Percentage of an item that must be played for it to count as completed |
 | JS_GEOLITE_ACCOUNT_ID | `null` | `123456` | [maxmind.com](https://www.maxmind.com/en/accounts/current/edit) account ID used for geolocating IP addresses |
 | JS_GEOLITE_LICENSE_KEY | `null` | `ASDWdaSdawe2sd186` | License key you generate on MaxMind to use their geolocation service |
