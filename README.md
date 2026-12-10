@@ -18,7 +18,7 @@
 - **Webhooks:** get notified when playback starts or ends, new media is added, or a full sync finishes, plus more.
 - **History import and migration:** import watch history from a v1 backup or the Playback Reporting plugin, and relink unlinked activity to library items.
 
-- **All new API:** With improved speed, system resource usage and enhanced functionality, all with a new coat of paint. The new API allows for much more freedom to query statistics data, with the help of [Gridify](https://alirezanet.github.io/Gridify/) filtering and pagination
+- **All new API:** With improved speed, system resource usage and enhanced functionality, all with a new coat of paint. The new API allows for more freedom to query statistics data, with the help of [Gridify](https://alirezanet.github.io/Gridify/) for filtering and pagination
 
 - **All new API:** The new UI gives a better cleaner look, with improved user experience in mind. Special thanks to [SlayerTO](https://github.com/SlayerTO) for helping lay the ground work for the new design.
 
