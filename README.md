@@ -146,6 +146,7 @@ With Docker, the container listens on port `8080`. Mount a volume at `/app/backu
 
 - **Bugs and feature requests:** [open an issue](https://github.com/JellyStat/Jellystat/issues/new/choose) here. Please report all problems in this repo, even if you think they're in the UI or API. We'll move them if needed.
 - **Questions and ideas:** use [Discussions](https://github.com/JellyStat/Jellystat/discussions).
+- **Chat:** join us on [Discord](https://discord.gg/9SMBj2RyEe).
 - **Security issues:** don't open a public issue. See the [security policy](https://github.com/JellyStat/.github/blob/main/SECURITY.md).
 
 ## Project structure
